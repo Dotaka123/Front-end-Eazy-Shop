@@ -3,7 +3,7 @@ import { BrowserRouter as Router, Routes, Route, Navigate, useNavigate } from 'r
 import './App.css';
 
 // API Configuration
-const API_URL = 'http://localhost:5000/api';
+const API_URL = 'https://back-end-eazy-shop.onrender.com/api';
 
 // ==================== CONTEXT ====================
 
